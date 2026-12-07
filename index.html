@@ -5,37 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>CyberShristhi'27 | Kanpur Institute of Technology</title>
   <meta name="description" content="CyberShristhi'27 — the annual technical fest of Kanpur Institute of Technology. From a single spark, an infinite future." />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Loader -->
   <div class="loader" id="loader">
     <div class="ld-num"><span id="ldNum">000</span><i>%</i></div>
     <div class="ld-bar"><b id="ldBar"></b></div>
     <small>INITIALISING CYBERSHRISTHI'27</small>
   </div>
 
-  <!-- Cursor -->
   <div id="trail"></div>
   <div id="cur-dot"></div>
   <div id="cur-ring"><span class="r"></span><em id="cur-label"></em></div>
   <div class="spot"></div>
-
-  <!-- Backgrounds -->
   <canvas id="gl"></canvas>
   <div class="grain"></div>
   <div class="gridlines"></div>
-
-  <!-- Page transition -->
   <div class="curtain" id="curtain"><span id="curtainTxt">CYBERSHRISTHI'27</span></div>
 
-  <!-- Nav -->
   <header class="nav" id="nav">
     <a href="#/home" class="brand" data-cursor="HOME">
-      <img src="https://kit.ac.in/web-assets/img/header/logo-1.jpg" alt="KIT" />
+      <img src="https://kit.ac.in/web-assets/img/header/logo-1.jpg" alt="KIT Logo" />
       <span><b>CYBERSHRISTHI'27</b><small>Kanpur Institute of Technology</small></span>
     </a>
     <nav class="links" id="links">
@@ -48,7 +38,7 @@
       <a href="#/sponsors" data-scramble>Sponsors</a>
       <a href="#/contact" data-scramble>Contact</a>
     </nav>
-    <a href="#/erp" class="btn sm" data-magnetic>Sign in</a>
+    <a href="#/login" class="btn sm" id="signBtn" data-magnetic>Sign in</a>
     <button class="burger" id="burger" aria-label="Menu"><i></i><i></i></button>
   </header>
 
@@ -66,6 +56,9 @@
     </div>
     <small>© 2027 CyberShristhi · Kanpur Institute of Technology · All rights reserved</small>
   </footer>
+
+  <div class="modal" id="modal"><div class="m-box" id="mBox"></div></div>
+  <div id="toasts"></div>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
